@@ -117,7 +117,7 @@ Artist: Queen
 If multiple artists have the same song title, the program does not guess. It writes a message asking the user to specify the artist.
 
 ```bash
-gradle run -q --args="'database/files/big_music_with_artists.csv' 'output/lyrics.txt' '-lyrics' 'Hurt'"
+gradle run -q --args="'database/files/duplicate_songs.csv' 'output/lyrics.txt' '-lyrics' 'Hurt'"
 cat output/lyrics.txt
 ```
 
@@ -132,7 +132,7 @@ Error: multiple artists found for 'Hurt'. Please specify artist.
 Then the user can run the command again with the artist included:
 
 ```bash
-gradle run -q --args="'database/files/big_music_with_artists.csv' 'output/lyrics.txt' '-lyrics' 'Hurt' 'Johnny Cash'"
+gradle run -q --args="'database/files/duplicate_songs.csv' 'output/lyrics.txt' '-lyrics' 'Hurt' 'Johnny Cash'"
 cat output/lyrics.txt
 ```
 
@@ -373,7 +373,7 @@ Artist: Queen
 If multiple artists have the same song title, the program does not guess. It writes a message asking the user to specify the artist.
 
 ```bash
-gradle run -q --args="'database/files/big_music_with_artists.csv' 'output/lyrics.txt' '-lyrics' 'Hurt'"
+gradle run -q --args="'database/files/duplicate_songs.csv' 'output/lyrics.txt' '-lyrics' 'Hurt'"
 cat output/lyrics.txt
 ```
 
@@ -388,7 +388,7 @@ Error: multiple artists found for 'Hurt'. Please specify artist.
 Then the user can run the command again with the artist included:
 
 ```bash
-gradle run -q --args="'database/files/big_music_with_artists.csv' 'output/lyrics.txt' '-lyrics' 'Hurt' 'Johnny Cash'"
+gradle run -q --args="'database/files/duplicate_songs.csv' 'output/lyrics.txt' '-lyrics' 'Hurt' 'Johnny Cash'"
 cat output/lyrics.txt
 ```
 
