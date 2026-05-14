@@ -1,0 +1,173 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Web Dashboard",
+            "request": "launch",
+            "mainClass": "MusicWebServer",
+            "projectName": "final-project-Intality"
+        },
+
+        {
+            "type": "java",
+            "name": "PA1 Song Stats (file1)",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/file1.csv",
+                "output/song_stats.csv"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "PA2 User Analysis (file2)",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/file2.csv",
+                "output/user_analysis.csv",
+                "-a"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "PA3 Song Similarity (file2)",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/file2.csv",
+                "output/song_similarity.csv",
+                "-u"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "PA4 Prediction (file4)",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/file4.csv",
+                "output/user_predictions.csv",
+                "-p"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "PA5 Recommendations (file3)",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/file3.csv",
+                "output/recommendations.csv",
+                "-r",
+                "song3",
+                "song5",
+                "song6"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "PA6 Playlist (rockpop)",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/rockpop.csv",
+                "output/generated_playlist.csv",
+                "-s",
+                "2",
+                "Bohemian Rhapsody",
+                "Stairway to Heaven"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "Final Next Song",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "output/generated_playlist.csv",
+                "output/nextsong.csv",
+                "-next"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "Final Next Song With History",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "output/generated_playlist.csv",
+                "output/nextsong.csv",
+                "-next",
+                "output/playback_history.txt"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "Final Lyrics Lookup",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/big_music_with_artists.csv",
+                "output/lyrics.txt",
+                "-lyrics",
+                "Bohemian Rhapsody"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "Final Lyrics Lookup With Artist",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/big_music_with_artists.csv",
+                "output/lyrics.txt",
+                "-lyrics",
+                "Hurt",
+                "Johnny Cash"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "PA6 Error (invalid K)",
+            "request": "launch",
+            "mainClass": "Cs214Project",
+            "projectName": "final-project-Intality",
+            "args": [
+                "database/files/file3.csv",
+                "output/playlist.csv",
+                "-s",
+                "0",
+                "song3"
+            ]
+        },
+
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}

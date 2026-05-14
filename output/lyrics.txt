@@ -1,0 +1,3 @@
+Error: multiple artists found for 'Hurt'. Please specify artist.
+- Johnny Cash
+- Nine Inch Nails

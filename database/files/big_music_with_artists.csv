@@ -1,0 +1,98 @@
+Bohemian Rhapsody,Queen,rock_fan1,5
+Bohemian Rhapsody,Queen,rock_fan2,5
+Bohemian Rhapsody,Queen,rock_fan3,4
+Bohemian Rhapsody,Queen,pop_fan1,1
+Bohemian Rhapsody,Queen,pop_fan2,2
+Bohemian Rhapsody,Queen,country_fan1,2
+Bohemian Rhapsody,Queen,country_fan2,3
+Bohemian Rhapsody,Queen,mixed_fan,4
+
+Stairway to Heaven,Led Zeppelin,rock_fan1,5
+Stairway to Heaven,Led Zeppelin,rock_fan2,4
+Stairway to Heaven,Led Zeppelin,rock_fan3,5
+Stairway to Heaven,Led Zeppelin,pop_fan1,1
+Stairway to Heaven,Led Zeppelin,pop_fan2,2
+Stairway to Heaven,Led Zeppelin,country_fan1,2
+Stairway to Heaven,Led Zeppelin,country_fan2,3
+Stairway to Heaven,Led Zeppelin,mixed_fan,4
+
+Hotel California,Eagles,rock_fan1,5
+Hotel California,Eagles,rock_fan2,4
+Hotel California,Eagles,rock_fan3,4
+Hotel California,Eagles,pop_fan1,1
+Hotel California,Eagles,pop_fan2,2
+Hotel California,Eagles,country_fan1,3
+Hotel California,Eagles,country_fan2,3
+Hotel California,Eagles,mixed_fan,4
+
+November Rain,Guns N' Roses,rock_fan1,4
+November Rain,Guns N' Roses,rock_fan2,5
+November Rain,Guns N' Roses,rock_fan3,5
+November Rain,Guns N' Roses,pop_fan1,2
+November Rain,Guns N' Roses,pop_fan2,2
+November Rain,Guns N' Roses,country_fan1,2
+November Rain,Guns N' Roses,country_fan2,3
+November Rain,Guns N' Roses,mixed_fan,4
+
+Sweet Child O' Mine,Guns N' Roses,rock_fan1,5
+Sweet Child O' Mine,Guns N' Roses,rock_fan2,5
+Sweet Child O' Mine,Guns N' Roses,rock_fan3,4
+Sweet Child O' Mine,Guns N' Roses,pop_fan1,1
+Sweet Child O' Mine,Guns N' Roses,pop_fan2,1
+Sweet Child O' Mine,Guns N' Roses,country_fan1,2
+Sweet Child O' Mine,Guns N' Roses,country_fan2,3
+Sweet Child O' Mine,Guns N' Roses,mixed_fan,4
+
+Dream On,Aerosmith,rock_fan1,5
+Dream On,Aerosmith,rock_fan2,4
+Dream On,Aerosmith,rock_fan3,5
+Dream On,Aerosmith,pop_fan1,1
+Dream On,Aerosmith,pop_fan2,2
+Dream On,Aerosmith,country_fan1,2
+Dream On,Aerosmith,country_fan2,2
+Dream On,Aerosmith,mixed_fan,4
+
+Carry On Wayward Son,Kansas,rock_fan1,4
+Carry On Wayward Son,Kansas,rock_fan2,5
+Carry On Wayward Son,Kansas,rock_fan3,4
+Carry On Wayward Son,Kansas,pop_fan1,1
+Carry On Wayward Son,Kansas,pop_fan2,2
+Carry On Wayward Son,Kansas,country_fan1,3
+Carry On Wayward Son,Kansas,country_fan2,2
+Carry On Wayward Son,Kansas,mixed_fan,4
+
+Free Bird,Lynyrd Skynyrd,rock_fan1,5
+Free Bird,Lynyrd Skynyrd,rock_fan2,4
+Free Bird,Lynyrd Skynyrd,rock_fan3,5
+Free Bird,Lynyrd Skynyrd,pop_fan1,1
+Free Bird,Lynyrd Skynyrd,pop_fan2,2
+Free Bird,Lynyrd Skynyrd,country_fan1,3
+Free Bird,Lynyrd Skynyrd,country_fan2,3
+Free Bird,Lynyrd Skynyrd,mixed_fan,4
+
+More Than a Feeling,Boston,rock_fan1,4
+More Than a Feeling,Boston,rock_fan2,5
+More Than a Feeling,Boston,rock_fan3,4
+More Than a Feeling,Boston,pop_fan1,2
+More Than a Feeling,Boston,pop_fan2,2
+More Than a Feeling,Boston,country_fan1,2
+More Than a Feeling,Boston,country_fan2,3
+More Than a Feeling,Boston,mixed_fan,4
+
+Don't Stop Believin',Journey,rock_fan1,5
+Don't Stop Believin',Journey,rock_fan2,4
+Don't Stop Believin',Journey,rock_fan3,4
+Don't Stop Believin',Journey,pop_fan1,2
+Don't Stop Believin',Journey,pop_fan2,3
+Don't Stop Believin',Journey,country_fan1,2
+Don't Stop Believin',Journey,country_fan2,3
+Don't Stop Believin',Journey,mixed_fan,4
+
+Neon Moon,Brooks & Dunn,rock_fan1,2
+Neon Moon,Brooks & Dunn,rock_fan2,3
+Neon Moon,Brooks & Dunn,rock_fan3,2
+Neon Moon,Brooks & Dunn,pop_fan1,1
+Neon Moon,Brooks & Dunn,pop_fan2,2
+Neon Moon,Brooks & Dunn,country_fan1,5
+Neon Moon,Brooks & Dunn,country_fan2,5
+Neon Moon,Brooks & Dunn,mixed_fan,4

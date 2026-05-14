@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Music Recommendation Dashboard</title>
+    <link rel="stylesheet" href="/web/styles.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div>
+            <p class="eyebrow">CS214 Final Project</p>
+            <h1>Music Recommendation Dashboard</h1>
+            <p class="hero-text">
+                A browser-based interface for playlist generation, next-song playback,
+                lyrics lookup, and the original music analysis pipeline.
+            </p>
+        </div>
+
+        <div class="hero-card">
+            <p>Application Flow</p>
+            <h2>CSV → Playlist → Next Song → Lyrics</h2>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-title">
+            <p class="eyebrow">Final Project Features</p>
+            <h2>New Music Tools</h2>
+        </section>
+
+        <section class="feature-grid">
+            <article class="card feature-card">
+                <div class="number">01</div>
+                <h3>Generate a Playlist</h3>
+
+                <p>
+                    Start by creating a playlist from the recommendation system.
+                    This uses selected seed songs as the starting points for K-means clustering.
+                </p>
+
+                <ol class="steps">
+                    <li>Choose an input CSV that uses the original PA format: <code>song,user,rating</code>.</li>
+                    <li>Enter a playlist name. It will be saved in the output folder as a <code>.csv</code> file.</li>
+                    <li>Enter the seed songs separated by commas.</li>
+                    <li>Click <strong>Generate Playlist</strong>.</li>
+                    <li>The generated playlist can then be used by the next-song feature.</li>
+                </ol>
+
+                <label for="playlistInput">Input CSV</label>
+                <input id="playlistInput" value="database/files/rockpop.csv">
+
+                <label for="playlistOutput">Playlist Name</label>
+                <input id="playlistOutput" value="generated_playlist">
+
+                <label for="seeds">Seed Songs</label>
+                <input id="seeds" value="Bohemian Rhapsody,Stairway to Heaven">
+
+                <button onclick="generatePlaylist()">Generate Playlist</button>
+            </article>
+
+            <article class="card feature-card">
+                <div class="number">02</div>
+                <h3>Play the Next Song</h3>
+
+                <p>
+                    After a playlist has been generated, this feature selects the next song
+                    using Fisher-Yates shuffle. Playback history prevents the same song from
+                    being selected again until the playlist is exhausted.
+                </p>
+
+                <ol class="steps">
+                    <li>Enter the playlist name created in the first step.</li>
+                    <li>The selected song will be saved automatically in the output folder as <code>nextsong.csv</code>.
+                    </li>
+                    <li>Enter a playback history name. It will be saved in the output folder as a <code>.txt</code>
+                        file.</li>
+                    <li>Click <strong>Play Next Song</strong>.</li>
+                    <li>Click it again to confirm that previously played songs are skipped.</li>
+                </ol>
+
+                <label for="nextPlaylist">Playlist Name</label>
+                <input id="nextPlaylist" value="generated_playlist">
+
+                <label for="historyFile">Playback History Name</label>
+                <input id="historyFile" value="playback_history">
+
+                <button onclick="playNextSong()">Play Next Song</button>
+                <button class="secondary" onclick="clearHistory()">Clear History</button>
+            </article>
+
+            <article class="card feature-card">
+                <div class="number">03</div>
+                <h3>Look Up Lyrics</h3>
+
+                <p>
+                    The lyrics feature uses a dataset that includes artist names. The program
+                    checks the dataset first, resolves the artist, calls the lyrics API, and
+                    saves the lyrics to a text file.
+                </p>
+
+                <ol class="steps">
+                    <li>Use a lyrics dataset with the format: <code>song,artist,user,rating</code>.</li>
+                    <li>Enter a song title from that dataset.</li>
+                    <li>Enter a lyrics output name. It will be saved in the output folder as a <code>.txt</code> file.
+                    </li>
+                    <li>Leave the artist blank unless multiple artists have the same song title.</li>
+                    <li>Click <strong>Look Up Lyrics</strong>.</li>
+                </ol>
+
+                <label for="lyricsInput">Lyrics Dataset</label>
+                <input id="lyricsInput" value="database/files/big_music_with_artists.csv">
+
+                <label for="lyricsOutput">Lyrics Output Name</label>
+                <input id="lyricsOutput" value="lyrics_output">
+
+                <label for="song">Song</label>
+                <input id="song" value="Bohemian Rhapsody">
+
+                <label for="artist">Artist, Optional</label>
+                <input id="artist" value="">
+
+                <button onclick="lookUpLyrics()">Look Up Lyrics</button>
+            </article>
+        </section>
+
+        <section class="card legacy-card">
+            <div class="section-title">
+                <p class="eyebrow">Full Pipeline Access</p>
+                <h2>Run Earlier Music Analysis Tools</h2>
+            </div>
+
+            <div class="legacy-grid">
+                <div>
+                    <label for="paMode">Mode</label>
+                    <select id="paMode" onchange="applyPaPreset()">
+                        <option value="">Song Statistics</option>
+                        <option value="-a">User Analysis</option>
+                        <option value="-u">Song Similarity</option>
+                        <option value="-p">Rating Prediction</option>
+                        <option value="-r">Recommendations</option>
+                        <option value="-s">Playlist</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="paInput">Input File</label>
+                    <input id="paInput" value="database/files/file1.csv">
+                </div>
+
+                <div>
+                    <label for="paOutput">Output File</label>
+                    <input id="paOutput" value="output/web_pa1.csv">
+                </div>
+
+                <div>
+                    <label for="paExtra">Extra Arguments</label>
+                    <input id="paExtra" value="">
+                </div>
+            </div>
+
+            <button onclick="runPaMode()">Run Selected Tool</button>
+        </section>
+
+        <section class="card output-card">
+            <div class="output-header">
+                <h2>Program Output</h2>
+                <button class="small secondary" onclick="clearOutput()">Clear Output</button>
+            </div>
+
+            <pre id="output">Output will appear here.</pre>
+        </section>
+    </main>
+
+    <script src="/web/app.js"></script>
+</body>
+
+</html>
